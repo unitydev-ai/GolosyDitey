@@ -30,7 +30,7 @@
   <p>Потрібні миша й клавіатура. Краще в навушниках.</p>
 </div>
 <button id="full" type="button">На весь екран</button>
-<script src="Build/53ec205e5836d5a4db4ded0e9f42ba37.loader.js"></script>
+<script src="Build/1fe85770f2581e63fb73b47d4c8ac5ef.loader.js"></script>
 <script>
   const at = id => document.getElementById(id);
   const canvas = at("unity-canvas");
@@ -38,12 +38,15 @@
   const fail = text => { at("loading").classList.remove("over"); at("track").style.display = "none"; at("note").textContent = text; };
   canvas.addEventListener("contextmenu", event => event.preventDefault()); // the right button listens
   canvas.addEventListener("pointerdown", () => canvas.focus());
+  // The engine breaks down on its own touch events ("trying to suspend without WebAssembly.promising"). Without them the browser turns a touch into a mouse click.
+  for (const touch of ["touchstart", "touchmove", "touchend", "touchcancel"])
+    window.addEventListener(touch, event => event.stopImmediatePropagation(), { capture: true, passive: true });
   document.addEventListener("pointerlockchange", () => document.body.classList.toggle("playing", document.pointerLockElement !== null));
   at("full").addEventListener("click", () => { document.documentElement.requestFullscreen(); canvas.focus(); });
 
   // Git hosts take no file over 100 MB, so the build cuts the data into parts. They are kept, or a second visit would download them again.
   const parts = 2;
-  const data = "Build/c5be91ec8648a0350c9339d2b52280cb.data.unityweb", code = "Build/ef259ca1a1326e8aa3e99f4425ee0ade.wasm.unityweb";
+  const data = "Build/aca16348fad01895b077b44bcbd2ecdf.data.unityweb", code = "Build/594b53aaef3fdb03d4fc7a3ed5de7660.wasm.unityweb";
   const shown = part => at("bar").style.width = 100 * part + "%";
   async function whole() {
     const store = self.caches ? await caches.open("voices").catch(() => null) : null; // private windows have none
@@ -80,7 +83,13 @@
     return URL.createObjectURL(new Blob(blobs));
   }
 
-  if (location.protocol === "file:")
+  // Asking for a mouse does not tell: phones with a pen say that they have one. An iPad calls itself a Mac.
+  const isPhone = navigator.userAgentData?.mobile || /Android|iPhone|iPad|iPod/.test(navigator.userAgent)
+    || /Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1;
+
+  if (isPhone)
+    fail("На телефоні й планшеті гра не працює. Відкрий цю сторінку на комп'ютері.");
+  else if (location.protocol === "file:")
     fail("З папки на диску гра не відкриється: браузер це забороняє. Потрібне посилання на сайт.");
   else if (!document.createElement("canvas").getContext("webgl2"))
     fail("Цей браузер не вміє WebGL 2. Спробуй свіжий Chrome, Edge або Firefox.");
