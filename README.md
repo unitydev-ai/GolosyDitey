@@ -1,6 +1,6 @@
 # Голоси Дітей
 
-![The guide in the light of a headlamp, in an overgrown yard at night](Posters/4-yard-night.jpg)
+![Голоси Дітей: the guide in the light of a headlamp, in an overgrown yard at night](Posters/4-yard-night-title.jpg)
 
 ### [▶ Play in the browser](https://unitydev-ai.github.io/GolosyDitey/)
 
