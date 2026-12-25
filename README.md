@@ -8,13 +8,13 @@ A quiet first-person walk through abandoned Prypiat ("Voices of the Children"). 
 
 You wake up in an abandoned flat, look around the yard by day and come back to sleep. At night Siryi takes you along to fetch water: through the courtyards, up a dark street and out of the headlights of a passing car, to a hatch at the old Yupiter plant. There are no weapons. You walk, listen and hide.
 
+![Голоси Дітей: the guide in the light of a headlamp, in an overgrown yard at night](Posters/4-yard-night-title.jpg)
+
 | | |
 |---|---|
 | ![A room with a table by the window](Posters/1-room.jpg) | ![Sunlight on the stairs](Posters/2-stairs.jpg) |
 | ![An entrance under red vines](Posters/3-entrance.jpg) | ![A street at night](Posters/5-street-night.jpg) |
 | ![Hiding from a car behind a bush](Posters/6-hiding.jpg) | ![The hatch at the Yupiter plant](Posters/7-hatch.jpg) |
-
-![Голоси Дітей: the guide in the light of a headlamp, in an overgrown yard at night](Posters/4-yard-night-title.jpg)
 
 The pictures are taken in the game with the graphics of the Windows version. The browser version looks simpler.
 
