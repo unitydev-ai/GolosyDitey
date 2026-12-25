@@ -18,6 +18,20 @@ You wake up in an abandoned flat, look around the yard by day and come back to s
 
 The pictures are taken in the game with the graphics of the Windows version. The browser version looks simpler.
 
+## Real places
+
+The flat and the entrance are rebuilt from the author's own photos, taken on a walk through Prypiat. On the left is the photo, on the right the game from the same angle or as close as it gets, by day.
+
+![The table by the window, the green sofa and the water bottles: photo and game](Posters/compare/flat-1-table.jpg)
+
+![The armchair and the peeling wallpaper: photo and game](Posters/compare/flat-2-armchair.jpg)
+
+![Three armchairs along the wall: photo and game](Posters/compare/flat-3-armchairs.jpg)
+
+![The entrance under the vines: photo and game](Posters/compare/yard-1-entrance.jpg)
+
+It is a reconstruction, not a copy: some things stand elsewhere, and the light is the game's own.
+
 ## Controls
 
 | Key | |
