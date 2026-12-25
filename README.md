@@ -1,6 +1,6 @@
 # Голоси Дітей
 
-[![Watch the trailer on YouTube](Posters/trailer.jpg)](https://youtu.be/9vixueXSd4c)
+[![Watch the trailer on YouTube](Posters/trailer.jpg)](https://youtu.be/Syj4_DyLVIk)
 
 ### [▶ Play in the browser](https://unitydev-ai.github.io/GolosyDitey/)
 
