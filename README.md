@@ -1,6 +1,6 @@
 # Голоси Дітей
 
-![Голоси Дітей: the guide in the light of a headlamp, in an overgrown yard at night](Posters/4-yard-night-title.jpg)
+[![Watch the trailer on YouTube](Posters/trailer.jpg)](https://youtu.be/9vixueXSd4c)
 
 ### [▶ Play in the browser](https://unitydev-ai.github.io/GolosyDitey/)
 
@@ -13,6 +13,8 @@ You wake up in an abandoned flat, look around the yard by day and come back to s
 | ![A room with a table by the window](Posters/1-room.jpg) | ![Sunlight on the stairs](Posters/2-stairs.jpg) |
 | ![An entrance under red vines](Posters/3-entrance.jpg) | ![A street at night](Posters/5-street-night.jpg) |
 | ![Hiding from a car behind a bush](Posters/6-hiding.jpg) | ![The hatch at the Yupiter plant](Posters/7-hatch.jpg) |
+
+![Голоси Дітей: the guide in the light of a headlamp, in an overgrown yard at night](Posters/4-yard-night-title.jpg)
 
 The pictures are taken in the game with the graphics of the Windows version. The browser version looks simpler.
 
